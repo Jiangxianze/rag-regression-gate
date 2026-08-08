@@ -1,0 +1,16 @@
+suite: refund-policy
+queries:
+  - id: refund-window
+    text: How long can a customer request a refund?
+    requiredDocuments: [policy-2026]
+    requiredChunks: [policy-2026#window, policy-2026#exceptions]
+    topK: 3
+  - id: invoice-download
+    text: Where can a customer download an invoice?
+    requiredDocuments: [billing-guide]
+    topK: 2
+thresholds:
+  minRecallAtK: 0.90
+  maxMrrDrop: 0.05
+  maxNdcgDrop: 0.05
+  maxP95LatencyIncrease: 0.20

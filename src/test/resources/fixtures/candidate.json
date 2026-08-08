@@ -1,0 +1,22 @@
+{
+  "name": "pr-142-chunk-size-1200",
+  "results": {
+    "refund-window": {
+      "queryId": "refund-window",
+      "latencyMs": 90,
+      "items": [
+        {"id": "faq#refund", "documentId": "faq", "score": 0.91},
+        {"id": "policy-2026#window", "documentId": "policy-2026", "score": 0.84},
+        {"id": "shipping#returns", "documentId": "shipping", "score": 0.80}
+      ]
+    },
+    "invoice-download": {
+      "queryId": "invoice-download",
+      "latencyMs": 70,
+      "items": [
+        {"id": "billing-guide#invoice", "documentId": "billing-guide", "score": 0.94},
+        {"id": "faq#billing", "documentId": "faq", "score": 0.71}
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "main",
+  "results": {
+    "refund-window": {
+      "queryId": "refund-window",
+      "latencyMs": 50,
+      "items": [
+        {"id": "policy-2026#window", "documentId": "policy-2026", "score": 0.98},
+        {"id": "policy-2026#exceptions", "documentId": "policy-2026", "score": 0.93}
+      ]
+    }
+  }
+}

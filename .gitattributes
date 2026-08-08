@@ -1,0 +1,6 @@
+mvnw.cmd text eol=crlf whitespace=-trailing-space
+mvnw text eol=lf
+*.java text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.json text eol=lf

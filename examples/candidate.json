@@ -1,0 +1,13 @@
+{
+  "name": "candidate",
+  "results": {
+    "refund-window": {
+      "queryId": "refund-window",
+      "latencyMs": 85,
+      "items": [
+        {"id": "faq#refund", "documentId": "faq", "score": 0.91},
+        {"id": "policy-2026#window", "documentId": "policy-2026", "score": 0.84}
+      ]
+    }
+  }
+}
