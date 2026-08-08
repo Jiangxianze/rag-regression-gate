@@ -23,7 +23,7 @@ class RegressionEvaluatorTest {
 
     @Test
     void calculatesChunkMetrics() {
-        MetricSet metrics = evaluator.metrics(suite.queries().getFirst(), baseline.result("refund-window"));
+        MetricSet metrics = evaluator.metrics(suite.queries().get(0), baseline.result("refund-window"));
 
         assertThat(metrics.recallAtK()).isEqualTo(1.0);
         assertThat(metrics.precisionAtK()).isCloseTo(2.0 / 3.0, within());
@@ -63,7 +63,7 @@ class RegressionEvaluatorTest {
 
     @Test
     void reportsLostGainedAndRankShiftedChunks() {
-        QueryDiff diff = evaluator.evaluate(suite, baseline, candidate).queries().getFirst();
+        QueryDiff diff = evaluator.evaluate(suite, baseline, candidate).queries().get(0);
 
         assertThat(diff.lost()).containsExactly("policy-2026#exceptions");
         assertThat(diff.gained()).containsExactly("shipping#returns");
@@ -82,7 +82,7 @@ class RegressionEvaluatorTest {
 
     @Test
     void doesNotCountDuplicateExpectedChunkTwice() {
-        GoldenQuery query = suite.queries().getFirst();
+        GoldenQuery query = suite.queries().get(0);
         QueryResult duplicates = new QueryResult(query.id(), 1, List.of(
                 new RetrievedItem("policy-2026#window", "policy-2026", 1),
                 new RetrievedItem("policy-2026#window", "policy-2026", 0.9)));

@@ -13,7 +13,7 @@ class RagGateFilesTest {
 
         assertThat(suite.suite()).isEqualTo("refund-policy");
         assertThat(suite.queries()).hasSize(2);
-        assertThat(suite.queries().getFirst().requiredChunks()).hasSize(2);
+        assertThat(suite.queries().get(0).requiredChunks()).hasSize(2);
         assertThat(suite.thresholds().minRecallAtK()).isEqualTo(0.90);
     }
 

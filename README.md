@@ -3,7 +3,7 @@
 **Languages:** English · [简体中文](#简体中文)
 
 [![Build](https://github.com/Jiangxianze/rag-regression-gate/actions/workflows/build.yml/badge.svg)](https://github.com/Jiangxianze/rag-regression-gate/actions/workflows/build.yml)
-[![Java 21+](https://img.shields.io/badge/Java-21%2B-007396)](https://adoptium.net/)
+[![Java 17+](https://img.shields.io/badge/Java-17%2B-007396)](https://adoptium.net/)
 [![Spring AI 2.0](https://img.shields.io/badge/Spring_AI-2.0-6DB33F)](https://spring.io/projects/spring-ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -147,7 +147,7 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 17
       - run: ./mvnw -B -ntp package
       - run: >-
           java -jar target/rag-regression-gate.jar
@@ -175,7 +175,7 @@ Generate `candidate.json` in an earlier application-specific step. Keep vector s
 ./mvnw -B -ntp clean verify
 ```
 
-The suite includes formula, duplicate-result, missing-query, pass/fail threshold, Top-K diff, adapter capture, CLI exit-code, JSON, text, and SARIF tests. CI runs on Java 21 and 25.
+The suite includes formula, duplicate-result, missing-query, pass/fail threshold, Top-K diff, adapter capture, CLI exit-code, JSON, text, and SARIF tests. CI runs on Java 17, 21, and 25.
 
 ## Roadmap
 
@@ -337,7 +337,7 @@ jobs:
       - uses: actions/setup-java@v5
         with:
           distribution: temurin
-          java-version: 21
+          java-version: 17
       - run: ./mvnw -B -ntp package
       - run: >-
           java -jar target/rag-regression-gate.jar
@@ -365,7 +365,7 @@ jobs:
 ./mvnw -B -ntp clean verify
 ```
 
-当前测试覆盖指标公式、重复结果、缺失 Query、阈值通过/失败、Top-K Diff、Adapter 捕获、CLI 退出码、JSON、文本和 SARIF。CI 在 Java 21 与 25 上运行。
+当前测试覆盖指标公式、重复结果、缺失 Query、阈值通过/失败、Top-K Diff、Adapter 捕获、CLI 退出码、JSON、文本和 SARIF。CI 在 Java 17、21 与 25 上运行。
 
 ## 路线图
 
